@@ -1,0 +1,14 @@
+**
+!Dockerfile
+!docker-entrypoint.sh
+!main.py
+!requirements.txt
+!app/
+!app/**/
+!app/**/*.py
+!src/
+!src/**/
+!src/**/*.py
+!src/ui/**/*.html
+!src/ui/**/*.js
+!src/ui/**/*.css

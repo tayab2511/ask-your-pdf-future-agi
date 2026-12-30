@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ask a Question | Ask Your PDF</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script type="module" src="/static/ask.js"></script>
+</head>
+<body>
+  <header><nav><a class="brand" href="/">Ask Your PDF</a><a href="/">Upload another PDF ↗</a></nav></header>
+  <main>
+    <h1>Ask a question</h1>
+    <p class="intro" id="document">Loading document…</p>
+    <div id="library" class="panel" hidden>
+      <label for="documents">Documents for this question</label>
+      <select id="documents" multiple aria-describedby="selection-help"></select>
+      <p id="selection-help" class="hint">Select up to four PDFs. Hold Ctrl to select more than one.</p>
+      <button id="remove" type="button">Remove current PDF</button>
+    </div>
+    <form id="question" class="panel">
+      <label for="prompt">Your question</label>
+      <textarea id="prompt" placeholder="What are the main findings?" rows="3" maxlength="1000" required></textarea>
+      <label for="answer-mode">Answer mode</label>
+      <select id="answer-mode" name="mode">
+        <option value="grounded">Grounded answer</option>
+        <option value="strict">Strict evidence (PDF quotes only)</option>
+      </select>
+      <button type="submit" disabled>Ask PDF</button>
+      <p class="status" role="status"></p>
+    </form>
+    <section id="answers" aria-label="Answers" aria-live="polite"></section>
+  </main>
+</body>
+</html>

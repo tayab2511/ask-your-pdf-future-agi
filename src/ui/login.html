@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demo sign-in | Ask Your PDF</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script type="module" src="/static/login.js"></script>
+</head>
+<body>
+  <header><nav><a class="brand" href="/">Ask Your PDF</a></nav></header>
+  <main>
+    <h1>Demo sign-in</h1>
+    <form class="panel" method="post" action="/login">
+      <label for="password">Demo password</label>
+      <input id="password" type="password" name="password" autocomplete="current-password" maxlength="256" required>
+      <button type="submit">Sign in</button>
+      <p id="login-error" role="alert" hidden>That password did not match.</p>
+    </form>
+  </main>
+</body>
+</html>

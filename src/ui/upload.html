@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Upload PDF | Ask Your PDF</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script type="module" src="/static/upload.js"></script>
+</head>
+<body>
+  <header><nav><a class="brand" href="/">Ask Your PDF</a><a href="/docs">API docs ↗</a></nav></header>
+  <main>
+    <h1>Upload a PDF</h1>
+    <p class="intro">Index a document, then ask questions and verify answers against the original pages.</p>
+    <form id="upload" class="panel">
+      <label class="drop" for="pdf">
+        <strong>Choose a PDF</strong>
+        <span>PDF · Up to 25 MB</span>
+        <input id="pdf" name="file" type="file" accept=".pdf,application/pdf" required>
+      </label>
+      <label for="size">Chunk size <span class="muted">(characters)</span></label>
+      <input id="size" name="chunk_size" type="number" value="500" min="100" max="2000" required>
+      <p class="hint">Smaller chunks retrieve shorter passages. Larger chunks retain more context.</p>
+      <button type="submit">Index PDF</button>
+      <progress id="progress" max="100" hidden aria-label="PDF upload progress"></progress>
+      <p class="status" role="status"></p>
+    </form>
+    <a id="resume" class="resume" hidden>Return to your last PDF →</a>
+    <p><a href="/ask">Open document library</a></p>
+  </main>
+</body>
+</html>

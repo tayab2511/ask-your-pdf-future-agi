@@ -1,0 +1,48 @@
+:root {
+  color-scheme: light;
+  font: 16px/1.55 system-ui, sans-serif;
+  color: #172c27;
+  background: #f4f5ed;
+  --muted: #50635a;
+  --accent: #165c47;
+  --border: #cad4c8;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+header { border-bottom: 1px solid var(--border); }
+nav, main { max-width: 760px; margin: auto; padding-inline: 24px; }
+nav { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 70px; }
+a { color: var(--accent); text-underline-offset: 4px; }
+.brand { color: inherit; font-weight: 750; text-decoration: none; }
+main { padding-block: clamp(36px, 8vw, 96px) 48px; }
+h1 { font: 500 clamp(3rem, 9vw, 5.75rem)/.95 Georgia, serif; letter-spacing: -.065em; margin: 0; }
+.intro { color: var(--muted); margin: 22px 0 32px; overflow-wrap: anywhere; }
+.panel { background: #fffefa; padding: clamp(18px, 4vw, 30px); border: 1px solid var(--border); border-radius: 16px; }
+.drop { display: grid; gap: 6px; padding: 24px; border: 1px dashed #799487; border-radius: 10px; background: #ecf4ed; margin-bottom: 24px; }
+.drop span, .hint, .muted { color: var(--muted); font-size: .9rem; font-weight: 400; }
+label { display: block; font-weight: 650; }
+input, textarea, button { font: inherit; }
+input[type="file"] { max-width: 100%; margin-top: 12px; }
+input[type="number"], textarea { padding: 10px 12px; border: 1px solid #799487; border-radius: 8px; margin-top: 8px; background: white; }
+input[type="number"] { width: 120px; }
+textarea { width: 100%; resize: vertical; margin-bottom: 12px; }
+button { background: var(--accent); border: 0; color: white; padding: 11px 20px; border-radius: 8px; font-weight: 650; cursor: pointer; }
+button:disabled { opacity: .55; cursor: default; }
+:focus-visible { outline: 3px solid #378569; outline-offset: 3px; }
+.status { margin: 12px 0 0; }
+.status:empty { display: none; }
+.resume:not([hidden]) { display: inline-block; margin-top: 18px; }
+.answer { margin-top: 18px; }
+.answer h2 { margin: 0; font-size: 1.15rem; }
+.answer p { white-space: pre-wrap; overflow-wrap: anywhere; }
+details { border-top: 1px solid var(--border); padding-top: 10px; margin-top: 10px; }
+summary { cursor: pointer; color: var(--accent); }
+.answer table { display: block; overflow-x: auto; border-collapse: collapse; max-width: 100%; }
+.answer th, .answer td { border: 1px solid #aab7a7; padding: .35rem .6rem; text-align: left; }
+.answer pre { overflow: auto; padding: .7rem; background: #eef2e8; }
+.answer .math { font-family: Georgia, serif; }
+#library { margin-bottom: 1rem; }
+#documents { display: block; width: 100%; margin: .5rem 0; }
+#progress { display: block; width: 100%; margin: .75rem 0; }
+#progress[hidden] { display: none; }

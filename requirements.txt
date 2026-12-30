@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+pypdf
+PyMuPDF>=1.27.2
+faiss-cpu
+numpy
+google-genai
+python-dotenv
+onnxruntime
+tokenizers==0.23.3

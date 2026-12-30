@@ -1,0 +1,13 @@
+.venv/
+.env
+.env.*
+!.env.example
+.rag-data/
+__pycache__/
+*.pyc
+*.pdf
+*.faiss
+*.sqlite*
+*.pem
+*.key
+node_modules/
